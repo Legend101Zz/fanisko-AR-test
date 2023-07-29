@@ -8,3 +8,7 @@ https://stadium-ar.onrender.com
 
 ### 2023-06-11
 - Refactor the cold start so a failure names the thing that actually failed.
+
+### 2023-07-29
+- Hoist the test fixture so the message is written once and read by everyone.
+- Audit the read path so the two paths can no longer disagree.
