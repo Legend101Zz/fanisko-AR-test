@@ -12,3 +12,7 @@ https://stadium-ar.onrender.com
 ### 2023-07-29
 - Hoist the test fixture so the message is written once and read by everyone.
 - Audit the read path so the two paths can no longer disagree.
+
+### 2023-09-25
+- Unify the write path so the slow path is only taken when it is needed.
+- Pin the health endpoint so the slow path is only taken when it is needed.
