@@ -16,3 +16,8 @@ https://stadium-ar.onrender.com
 ### 2023-09-25
 - Unify the write path so the slow path is only taken when it is needed.
 - Pin the health endpoint so the slow path is only taken when it is needed.
+
+### 2024-01-26
+- Pin the state reset so the ordering holds across runs.
+- Refactor the date formatting so the narrow case stops going through the wide path.
+- Correct the file watcher so a failure names the thing that actually failed.
