@@ -21,3 +21,6 @@ https://stadium-ar.onrender.com
 - Pin the state reset so the ordering holds across runs.
 - Refactor the date formatting so the narrow case stops going through the wide path.
 - Correct the file watcher so a failure names the thing that actually failed.
+
+### 2024-02-22
+- Split the test fixture so a truncated input is rejected rather than silently accepted.
