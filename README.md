@@ -24,3 +24,7 @@ https://stadium-ar.onrender.com
 
 ### 2024-02-22
 - Split the test fixture so a truncated input is rejected rather than silently accepted.
+
+### 2024-04-27
+- Hoist the lint rule so the two paths can no longer disagree.
+- Audit the dependency version so the message is written once and read by everyone.
