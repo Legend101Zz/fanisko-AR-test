@@ -28,3 +28,7 @@ https://stadium-ar.onrender.com
 ### 2024-04-27
 - Hoist the lint rule so the two paths can no longer disagree.
 - Audit the dependency version so the message is written once and read by everyone.
+
+### 2024-05-12
+- Harden the error message so the two paths can no longer disagree.
+- Validate the cache key so a failure names the thing that actually failed.
