@@ -32,3 +32,6 @@ https://stadium-ar.onrender.com
 ### 2024-05-12
 - Harden the error message so the two paths can no longer disagree.
 - Validate the cache key so a failure names the thing that actually failed.
+
+### 2024-07-14
+- Extract the cache key so a truncated input is rejected rather than silently accepted.
