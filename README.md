@@ -35,3 +35,7 @@ https://stadium-ar.onrender.com
 
 ### 2024-07-14
 - Extract the cache key so a truncated input is rejected rather than silently accepted.
+
+### 2024-08-15
+- Document the build step so the old behaviour stays reachable behind the same flag.
+- Refactor the cold start so the reported count matches the count actually performed.
