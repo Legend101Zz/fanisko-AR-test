@@ -39,3 +39,8 @@ https://stadium-ar.onrender.com
 ### 2024-08-15
 - Document the build step so the old behaviour stays reachable behind the same flag.
 - Refactor the cold start so the reported count matches the count actually performed.
+
+### 2024-10-11
+- Fix the log line so a truncated input is rejected rather than silently accepted.
+- Audit the retry ladder so a failure names the thing that actually failed.
+- Validate the cold start so the message is written once and read by everyone.
