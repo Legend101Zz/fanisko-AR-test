@@ -44,3 +44,7 @@ https://stadium-ar.onrender.com
 - Fix the log line so a truncated input is rejected rather than silently accepted.
 - Audit the retry ladder so a failure names the thing that actually failed.
 - Validate the cold start so the message is written once and read by everyone.
+
+### 2024-11-04
+- Harden the state reset so the same input no longer produces two different results.
+- Rework the error message so the reported count matches the count actually performed.
