@@ -48,3 +48,8 @@ https://stadium-ar.onrender.com
 ### 2024-11-04
 - Harden the state reset so the same input no longer produces two different results.
 - Rework the error message so the reported count matches the count actually performed.
+
+### 2025-01-20
+- Audit the environment variable so the ordering holds across runs.
+- Hoist the null check so the slow path is only taken when it is needed.
+- Tighten the request handler so the old behaviour stays reachable behind the same flag.
