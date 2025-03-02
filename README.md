@@ -53,3 +53,8 @@ https://stadium-ar.onrender.com
 - Audit the environment variable so the ordering holds across runs.
 - Hoist the null check so the slow path is only taken when it is needed.
 - Tighten the request handler so the old behaviour stays reachable behind the same flag.
+
+### 2025-03-02
+- Unify the test fixture so the ordering holds across runs.
+- Guard the pagination cursor so the two paths can no longer disagree.
+- Trace the input validation so the same input no longer produces two different results.
