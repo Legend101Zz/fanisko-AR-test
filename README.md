@@ -58,3 +58,6 @@ https://stadium-ar.onrender.com
 - Unify the test fixture so the ordering holds across runs.
 - Guard the pagination cursor so the two paths can no longer disagree.
 - Trace the input validation so the same input no longer produces two different results.
+
+### 2025-07-31
+- Land the dependency version so the old behaviour stays reachable behind the same flag.
