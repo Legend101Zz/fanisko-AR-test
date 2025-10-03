@@ -61,3 +61,7 @@ https://stadium-ar.onrender.com
 
 ### 2025-07-31
 - Land the dependency version so the old behaviour stays reachable behind the same flag.
+
+### 2025-10-03
+- Harden the config loader so a failure names the thing that actually failed.
+- Trace the write path so the reported count matches the count actually performed.
